@@ -7,9 +7,8 @@ There is no README. The skill itself, `design-craft/SKILL.md`, is the entry poin
 | Thing | Where / value |
 |---|---|
 | Purpose | `design-craft`: a visual and product design method for any UI surface. Pick a structural archetype, parametrize it with semantic tokens, apply the surface guide, then verify against a checklist. |
-| Layout | `design-craft/SKILL.md`: the workflow. `design-craft/references/archetypes/` (one file per archetype, `INDEX.md`), `references/guides/` (landing page, web app, mobile app, slides, product patterns), `references/tokens/` (palettes, fonts, imagery, `tokens.json`) and `references/token-mapping.md`. `design-craft.skill`: a zip package of `design-craft/`. `workspace/`: the eval run from skill creation (eval prompts, iteration-1 outputs, `grade.py`, a review viewer). |
+| Layout | `design-craft/SKILL.md`: the workflow. `design-craft/references/archetypes/` (one file per archetype, `INDEX.md`), `references/guides/` (landing page, web app, mobile app, slides, product patterns), `references/tokens/` (palettes, fonts, imagery, `tokens.json`) and `references/token-mapping.md`. `design-craft.skill`: a zip package of `design-craft/`. |
 | Install on this machine | `~/.claude/skills/design-craft/` is a plain copy of `design-craft/`, not a symlink. After editing here, copy the folder there again and rebuild `design-craft.skill`. |
-| Testing | `workspace/evals/evals.json` holds the eval prompts. `workspace/grade.py` and the viewer come from the skill-creator flow. |
 | Remote | `git@github.com:ShlomoSerber/claude_code_design_craft_skill.git`, branch `main`. |
 
 ## Invariants
